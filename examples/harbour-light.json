@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/exhibit-md/main/schema/exhibit-md.schema.json",
+  "title": "Harbour Light",
+  "subtitle": "Six painters on water, weather and the hour before dusk",
+  "dates": "12 April to 28 June 2027",
+  "venue": "Northquay Gallery",
+  "address": "14 Cable Street, Fernport",
+  "hours": "Tuesday to Sunday, 10:00 to 17:00. Free entry.",
+  "curator": "Maren Oyelaran",
+  "intro": "Harbour Light follows one afternoon across six studios. Each painter works from the same stretch of water, at a different hour and in a different weather.\n\nThe rooms move from slack water to a coming storm to the last light. Stay with one picture for a minute. The colour changes while you look.",
+  "sections": [
+    { "id": "slack", "room": "Gallery 1", "title": "Slack Water", "intro": "The tide stops and the harbour goes still. These paintings hold that pause: flat water, low sun and almost no horizon." },
+    { "id": "weather", "room": "Gallery 2", "title": "Weather Coming", "intro": "Wind first, then colour. The painters here work fast, in hard bands and sudden arcs, before the front arrives." },
+    { "id": "dusk", "room": "Gallery 3", "title": "The Last Light", "intro": "The sun drops behind the breakwater. Dark grounds, small bright discs and long reflections close the show." }
+  ],
+  "artists": [
+    { "name": "Halvard Lindqvist", "born": "b. 1971", "bio": "Halvard Lindqvist paints in oil on linen, in thin layers that dry between visits to the quay. He works from memory and keeps no sketches. He lives and works in Fernport." },
+    { "name": "Odette Brannigan", "born": "b. 1984", "bio": "Odette Brannigan makes large canvases from ground pigment and chalk. She mixes every colour by hand and keeps a log of the recipes. She teaches painting at the Fernport School of Art." },
+    { "name": "Tomasz Wierzba", "born": "1949 to 2019", "bio": "Tomasz Wierzba painted the harbour for forty years, always from the east pier. This room shows his late work, lent by his family." },
+    { "name": "Suyin Calloway", "born": "b. 1990", "bio": "Suyin Calloway builds her pictures from cut paper and acrylic. She starts with the sky and works down." },
+    { "name": "Dario Pellegrini-Hart", "born": "b. 1978", "bio": "Dario Pellegrini-Hart is a self-taught painter and a former ferry pilot. His pictures record what he saw from the bridge." },
+    { "name": "Imke Dorrestein", "born": "b. 1965", "bio": "Imke Dorrestein works in egg tempera on panel. A single small picture takes her several months." }
+  ],
+  "works": [
+    {
+      "section": "slack", "artist": "Halvard Lindqvist", "title": "Slack Water, Eight O'Clock", "year": "2024", "medium": "Oil on linen",
+      "size": { "h": 120, "w": 120 }, "credit": "Courtesy of the artist", "image": "art/sun-arc-1.svg",
+      "text": "The tide turns at eight and the harbour holds its breath. Lindqvist paints that pause as two overlapping discs, one of warm sun and one of its reflection, so the water seems to hold a second sky."
+    },
+    {
+      "section": "slack", "artist": "Odette Brannigan", "title": "Chalk Tide", "year": "2025", "medium": "Pigment and chalk on canvas",
+      "size": { "h": 150, "w": 120 }, "credit": "Collection of the Northquay Trust", "image": "art/sun-arc-2.svg"
+    },
+    {
+      "section": "slack", "artist": "Imke Dorrestein", "title": "Small Harbour with Three Bands", "year": "2023", "medium": "Egg tempera on panel",
+      "size": { "h": 35, "w": 28, "unit": "cm" }, "credit": "Private collection", "image": "art/bands-1.svg"
+    },
+    {
+      "section": "slack", "artist": "Tomasz Wierzba", "title": "East Pier, Low Water", "year": "2016", "medium": "Oil on board",
+      "size": { "h": 24, "w": 30, "unit": "in" }, "credit": "Lent by the Wierzba family", "image": "art/tide-1.svg",
+      "text": "Wierzba returned to the east pier almost every morning for forty years. In this late picture the water is a set of flat bands and the pier has gone, leaving only the habit of looking."
+    },
+    {
+      "section": "weather", "artist": "Dario Pellegrini-Hart", "title": "Front Approaching", "year": "2025", "medium": "Acrylic on canvas",
+      "size": { "h": 96, "w": 120 }, "credit": "Courtesy of the artist and Marlow Street Projects", "image": "art/sun-arc-3.svg"
+    },
+    {
+      "section": "weather", "artist": "Suyin Calloway", "title": "Wind, Six Strips", "year": "2026", "medium": "Cut paper and acrylic on board",
+      "size": { "h": 100, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/bands-2.svg",
+      "text": "Calloway cuts the sky into strips and lays them down one at a time. The harder the wind in the picture, the narrower the strips. This is her sixth cut and her narrowest."
+    },
+    {
+      "section": "weather", "artist": "Odette Brannigan", "title": "Pale Ring", "year": "2026", "medium": "Pigment and chalk on canvas",
+      "size": { "h": 100, "w": 90 }, "credit": "Courtesy of the artist", "image": "art/rings-2.svg"
+    },
+    {
+      "section": "weather", "artist": "Halvard Lindqvist", "title": "Quay Wall, Noon", "year": "2025", "medium": "Oil on linen",
+      "size": { "h": 80, "w": 100 }, "credit": "Private collection", "image": "art/blocks-1.svg"
+    },
+    {
+      "section": "dusk", "artist": "Imke Dorrestein", "title": "Breakwater, Last Light", "year": "2026", "medium": "Egg tempera on panel",
+      "size": { "h": 40, "w": 40 }, "credit": "Courtesy of the artist", "image": "art/rings-3.svg",
+      "text": "Dorrestein spent four months on this panel. The sun is the size of a coin and sits just above the line where the breakwater meets the water. The warm disc glows because the ground around it is so dark."
+    },
+    {
+      "section": "dusk", "artist": "Tomasz Wierzba", "title": "Evening Swell", "year": "2018", "medium": "Oil on canvas",
+      "size": { "h": 80, "w": 100 }, "credit": "Lent by the Wierzba family", "image": "art/tide-2.svg"
+    },
+    {
+      "section": "dusk", "artist": "Dario Pellegrini-Hart", "title": "Bridge View, Dusk Crossing", "year": "2024", "medium": "Acrylic on canvas",
+      "size": { "h": 80, "w": 80 }, "credit": "Collection of the Northquay Trust", "image": "art/dots-1.svg"
+    },
+    {
+      "section": "dusk", "artist": "Suyin Calloway", "title": "Slant of Evening", "year": "2027", "medium": "Cut paper and acrylic on board",
+      "size": { "h": 80, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/slant-1.svg"
+    }
+  ],
+  "theme": "wall",
+  "mode": "labels",
+  "lang": "en"
+}

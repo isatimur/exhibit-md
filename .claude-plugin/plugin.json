@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "exhibit-md",
+  "displayName": "Exhibit",
+  "version": "0.1.0",
+  "description": "Give your agent the works in a show, get wall labels and a gallery guide to print. Print-ready HTML with five themes. Install: /plugin marketplace add isatimur/exhibit-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/exhibit-md/",
+  "repository": "https://github.com/isatimur/exhibit-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

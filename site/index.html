@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exhibit · Give your agent the works in a show, get wall labels and a gallery guide to print.</title>
+<meta name="description" content="Give your agent the works in a show, get wall labels and a gallery guide to print. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/exhibit-md/">
+<meta name="theme-color" content="#f1eee8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Exhibit">
+<meta property="og:description" content="Give your agent the works in a show, get wall labels and a gallery guide to print.">
+<meta property="og:url" content="https://isatimur.github.io/exhibit-md/">
+<meta property="og:image" content="https://isatimur.github.io/exhibit-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Exhibit: a framed abstract painting beside its wall label, with the line: wall labels and a gallery guide to print.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero-wall">
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="exhibit-md home">exhibit</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li class="hide-s"><a href="#output">Output</a></li>
+        <li class="hide-s"><a href="#themes">Themes</a></li>
+        <li><a href="https://github.com/isatimur/exhibit-md">Source</a></li>
+        <li><a class="btn btn-small" href="#install">Get started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding-bottom: clamp(56px, 8vw, 110px)">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>exhibit</h1>
+        <p class="lede">Give your agent the works in a show, get wall labels and a gallery guide to print.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/exhibit-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/exhibit-md</code></p>
+      </div>
+      <div class="hang">
+        <figure class="frame" style="margin:0">
+          <div class="canvas"><img src="art/sun-arc-1.svg" width="1000" height="1000" alt="An abstract painting: a large ochre disc cut by a pale curve on a bone ground"></div>
+        </figure>
+        <a class="wall-label" href="examples/harbour-light-labels-wall.html"><img src="shots/wall-label.jpg" width="680" height="605" alt="The wall label for the painting: artist, title in italics, year, medium, size in centimetres and inches, credit line and a short text"></a>
+        <div class="holder">
+          <a class="guide" href="examples/harbour-light-guide-wall.html"><img src="shots/wall-guide.jpg" width="1119" height="1587" alt="The gallery guide cover: the painting, the show title, its dates and the venue"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</div>
+
+<main id="rest">
+  <section id="output" aria-labelledby="output-title">
+    <div class="wrap">
+      <p class="eyebrow">One JSON file, three printouts</p>
+      <h2 id="output-title">Everything the show needs on paper.</h2>
+      <p class="section-lede">Every image here is real output from the engine. Open a page to see the whole thing.</p>
+      <div class="outputs">
+        <figure>
+          <a class="pic" href="examples/harbour-light-labels-wall.html"><img src="shots/labels-sheet.jpg" width="1587" height="2245" loading="lazy" alt="A sheet of ten tombstone labels in two columns, each with artist, italic title, year, medium, size in centimetres and inches, and credit"></a>
+          <figcaption><b>Wall labels</b> Tombstones, extended labels, section panels and a title wall. Print, cut along the dashed lines, hang.</figcaption>
+        </figure>
+        <figure>
+          <a class="pic" href="examples/harbour-light-guide-wall.html"><img src="shots/guide-page.jpg" width="1119" height="1587" loading="lazy" alt="A page of the gallery guide: the room name, a short introduction and a numbered list of works with small images"></a>
+          <figcaption><b>Gallery guide</b> A booklet with a cover, a welcome, one page per room, a floor list and artist biographies. It always ends on a multiple of four pages.</figcaption>
+        </figure>
+        <figure>
+          <a class="pic" href="examples/harbour-light-prices-wall.html"><img src="shots/price-list.jpg" width="1587" height="2245" loading="lazy" alt="A price list in the art fair theme: eight rows with a thumbnail, artist, italic title, medium, size, price and status"></a>
+          <figcaption><b>Price list</b> A clean list for fair booths, with the price and the status of each work: available, reserved or sold.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="band" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Hand over the works. Get the labels.</h2>
+      <blockquote class="ask">“Here are the twelve works for Harbour Light, with sizes, dates and the curator’s texts. Make labels and a guide.”</blockquote>
+      <ol class="steps">
+        <li>
+          <h3>Give the works</h3>
+          <p>Paste your list, or point the agent at a spreadsheet. It asks only for what is missing and keeps your facts as they are.</p>
+        </li>
+        <li>
+          <h3>Pick a theme</h3>
+          <p>The agent shows one sample page in three themes. You choose. Sizes appear in centimetres and inches, in museum order.</p>
+        </li>
+        <li>
+          <h3>Print</h3>
+          <p>You get one HTML file per printout. Open it, print at 100 per cent, or ask for a PDF.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="eyebrow">Five themes</p>
+      <h2 id="themes-title">Each one has its own voice.</h2>
+      <p class="section-lede">A type pairing, a palette and a layout for each. Not just a new colour.</p>
+      <div class="themes">
+        <figure>
+          <div class="theme-pair">
+            <a href="examples/harbour-light-labels-wall.html"><img src="shots/wall-guide.jpg" width="1119" height="1587" loading="lazy" alt="Wall theme guide cover: ochre arcs, a tight geometric sans on gallery white"></a>
+            <img src="shots/wall-label.jpg" width="680" height="605" loading="lazy" alt="Wall theme label with an ochre edge and a tight geometric sans">
+          </div>
+          <figcaption><b>wall</b> Gallery white and a geometric sans, with one ochre arc. The default.</figcaption>
+        </figure>
+        <figure>
+          <div class="theme-pair">
+            <a href="examples/harbour-light-labels-salon.html"><img src="shots/salon-guide.jpg" width="1119" height="1587" loading="lazy" alt="Salon theme guide cover: Garamond on ivory inside a double gold frame"></a>
+            <img src="shots/salon-label.jpg" width="680" height="605" loading="lazy" alt="Salon theme label: small capitals in Garamond with a gold border">
+          </div>
+          <figcaption><b>salon</b> Garamond, small capitals and a double gold frame. A museum of old masters.</figcaption>
+        </figure>
+        <figure>
+          <div class="theme-pair">
+            <a href="examples/harbour-light-labels-kunst.html"><img src="shots/kunst-guide.jpg" width="1119" height="1587" loading="lazy" alt="Kunst theme guide cover: grotesk capitals under a thick black bar with a cobalt label"></a>
+            <img src="shots/kunst-label.jpg" width="680" height="605" loading="lazy" alt="Kunst theme label: grotesk capitals and monospaced detail lines under a black bar">
+          </div>
+          <figcaption><b>kunst</b> Swiss grid, grotesk capitals, monospaced detail and cobalt blue.</figcaption>
+        </figure>
+        <figure>
+          <div class="theme-pair">
+            <a href="examples/harbour-light-labels-noir.html"><img src="shots/noir-guide.jpg" width="1119" height="1587" loading="lazy" alt="Noir theme guide cover: ivory display serif on a near-black page with a brass rule"></a>
+            <img src="shots/noir-label.jpg" width="680" height="605" loading="lazy" alt="Noir theme label: ivory text on a near-black label with a brass number">
+          </div>
+          <figcaption><b>noir</b> A near-black wall, a high-contrast serif and brass. An evening opening.</figcaption>
+        </figure>
+        <figure>
+          <div class="theme-pair">
+            <a href="examples/harbour-light-labels-fair.html"><img src="shots/fair-guide.jpg" width="1119" height="1587" loading="lazy" alt="Fair theme guide cover: large italic serif title with a vermilion dot on white"></a>
+            <img src="shots/fair-label.jpg" width="680" height="605" loading="lazy" alt="Fair theme label: a large italic artist name over monospaced detail lines">
+          </div>
+          <figcaption><b>fair</b> Large italic serif over monospaced detail, with one vermilion mark. Built for fairs.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Pick the way you work.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/exhibit-md
+/plugin install exhibit-md@exhibit-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/exhibit-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/exhibit-md render show.json --mode labels</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="eyebrow">Examples</p>
+      <h2 id="examples-title">Five shows, all invented.</h2>
+      <p class="section-lede">Each one renders in every theme. The links open the labels, guide or price list.</p>
+      <ul class="example-list">
+        <li><a href="examples/harbour-light-labels-wall.html">Harbour Light</a><p>A group show of six painters in three rooms. Wall labels with extended texts.</p><p class="also"><a href="examples/harbour-light-guide-wall.html">Guide</a> · <a href="examples/harbour-light-prices-wall.html">Price list</a></p></li>
+        <li><a href="examples/quiet-rooms-guide-salon.html">Quiet Rooms</a><p>A solo show of eight paintings with long label texts. A gallery guide in the salon theme.</p></li>
+        <li><a href="examples/paper-fair-prices-fair.html">Lowmoor Editions at Paper Fair</a><p>A fair booth with fourteen works on paper and a price list with statuses.</p></li>
+        <li><a href="examples/sea-light-ar-labels-noir.html">ضوء البحر</a><p>An Arabic show. The labels run right to left in the noir theme.</p></li>
+        <li><a href="examples/garden-of-light-ja-guide-kunst.html">光の庭</a><p>A show in Japanese, Russian and English on one page. A guide in the kunst theme.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">exhibit</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/exhibit-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbour Light · wall labels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d5ce;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:calc(var(--k,1)*10pt);line-height:1.42;overflow-wrap:anywhere;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.18)}
+body [data-fit]{font-size:calc(var(--bs)*var(--scale,1))}
+em{font-style:italic}
+.sheet-labels{background:#fff;align-items:center;justify-content:center}
+.grid{display:grid;justify-content:center;align-content:center}
+.grid-tomb{grid-template-columns:repeat(2,85mm);grid-auto-rows:50mm}
+.grid-ext{grid-template-columns:repeat(2,90mm);grid-auto-rows:80mm}
+.lbl{position:relative;overflow:hidden;background:var(--lbl);color:var(--ink);outline:.2mm dashed #a9a9a9;outline-offset:-.1mm}
+.lbl-in{--bs:9pt;position:relative;height:100%;padding:5mm 5.5mm 4mm;overflow:hidden;font-family:var(--body);line-height:1.34;text-align:start}
+.lbl-num{position:absolute;top:3.6mm;inset-inline-end:4.4mm;font-family:var(--head);font-size:1.05em;line-height:1;color:var(--accent)}
+.lbl-artist{font-family:var(--head);font-weight:var(--hw);font-size:1.28em;line-height:1.15;margin-bottom:.3em;padding-inline-end:2.4em}
+.lbl-artist .born{font-family:var(--body);font-weight:400;font-size:.68em;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
+.lbl-title{font-size:1.1em;margin-bottom:.45em}
+.lbl-medium,.lbl-dim{color:var(--ink)}
+.lbl-credit{margin-top:.5em;font-size:.86em;color:var(--muted)}
+.lbl-text{margin-top:.75em;padding-top:.7em;border-top:.2mm solid var(--rule)}
+.lbl-text p+p,.lbl-text p+ul,.lbl-text ul+p{margin-top:.55em}
+.pg{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:calc(var(--k)*15mm) calc(var(--k)*15mm) calc(var(--k)*12mm);position:relative}
+.hd{flex:none}
+.bd{flex:1 1 auto;min-height:0;overflow:hidden;--bs:calc(var(--k)*10pt)}
+.ft{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1em}
+.kick{font-family:var(--head);font-size:.8em;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:1.1em}
+.ttl{font-family:var(--head);font-weight:var(--hw);line-height:1.02;text-wrap:balance}
+.sub{font-family:var(--head);color:var(--muted);line-height:1.2}
+.meta{line-height:1.45}
+.txt p+p,.txt p+ul,.txt ul+p{margin-top:.8em}
+.txt ul{list-style:none}.txt li{padding-inline-start:1.1em;position:relative}.txt li::before{content:"–";position:absolute;inset-inline-start:0}
+.folio{font-family:var(--head);font-size:.8em;color:var(--muted);letter-spacing:.06em}
+.k-tw .ttl{font-size:5.4em}
+.k-tw .sub{font-size:1.9em;margin-top:.5em}
+.k-tw .hd{max-width:68%}
+.k-tw .bd{--bs:calc(var(--k)*17pt);margin-top:calc(var(--k)*30mm);max-width:84%}
+.k-tw .meta{font-size:1.5em}
+.k-tw .cur{font-size:1.05em;color:var(--muted);margin-top:.5em}
+.k-panel .hd{max-width:68%}
+.k-panel .ttl{font-size:5.6em}
+.k-panel .bd{--bs:calc(var(--k)*22pt);margin-top:calc(var(--k)*34mm);max-width:84%;line-height:1.3}
+.k-panel .meta{font-size:.95em;color:var(--muted)}
+.k-cover .art{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;margin-bottom:calc(var(--k)*9mm);overflow:hidden;position:relative}
+.k-cover .art img{width:100%;height:100%;object-fit:cover}
+.grid-ext .lbl-in{--bs:10pt}
+.k-cover .ttl{font-size:3.5em}
+.k-cover .sub{font-size:1.25em;margin-top:.4em}
+.k-cover .meta{font-size:1.02em;margin-top:1.4em}
+.k-wel .ttl,.k-sec .ttl,.k-floor .ttl,.k-art .ttl,.k-notes .ttl{font-size:2.5em}
+.k-wel .hd,.k-sec .hd,.k-floor .hd,.k-art .hd,.k-notes .hd{margin-bottom:calc(var(--k)*7mm)}
+.k-wel .bd{--bs:calc(var(--k)*11pt)}
+.k-wel .info{font-size:.92em;color:var(--muted);line-height:1.6}
+.ws{list-style:none;margin-top:1.1em}
+.w{display:flex;gap:.9em;align-items:flex-start;padding:.62em 0;border-top:.2mm solid var(--rule)}
+.w .n{flex:none;width:2em;font-family:var(--head);font-weight:var(--hw);color:var(--accent)}
+.w .th{flex:none;width:3.6em;height:3.6em;object-fit:contain}
+.w .wi{flex:1 1 auto;min-width:0}
+.w .wa{font-family:var(--head);font-weight:var(--hw)}
+.w .wm{font-size:.88em;color:var(--muted)}
+.fl{display:flex;align-items:baseline;gap:1em;padding:.9em 0;border-top:.2mm solid var(--rule)}
+.fl .room{flex:none;width:7em;font-family:var(--head);font-size:.8em;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.fl .ft-t{flex:1 1 auto;font-family:var(--head);font-weight:var(--hw);font-size:1.2em;line-height:1.15}
+.fl .rng{flex:none;font-family:var(--head);font-size:1.2em}
+.ab{padding:calc(var(--k)*4mm) 0;border-top:.2mm solid var(--rule)}
+.ab .an{font-family:var(--head);font-weight:var(--hw);font-size:1.4em;line-height:1.1}
+.ab .born{color:var(--muted);font-size:.9em;margin:.2em 0 .6em}
+.ab .bio{font-size:1em}
+.k-notes .bd{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--k)*8mm - .25mm),var(--rule) calc(var(--k)*8mm - .25mm),var(--rule) calc(var(--k)*8mm))}
+.k-back .pg{justify-content:flex-end}
+.k-back .ttl{font-size:2.1em}
+.k-back .meta{margin-top:1.2em}
+.k-back .made{margin-top:calc(var(--k)*14mm);font-size:.78em;color:var(--muted);letter-spacing:.04em}
+.k-price .ttl{font-size:2.7em}
+.k-price .sub{font-size:1.05em;margin-top:.4em}
+.k-price .hd{margin-bottom:calc(var(--k)*6mm)}
+.rows{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.pr{--bs:calc(var(--k)*9pt);flex:0 0 12.5%;min-height:0;overflow:hidden;display:grid;grid-template-columns:2.2em 5.5em 1fr auto;gap:1.1em;align-items:center;border-top:.2mm solid var(--rule);padding:.5em 0}
+.pr .n{font-family:var(--head);font-weight:var(--hw);color:var(--accent)}
+.pr .th{width:100%;height:100%;max-height:5.2em;object-fit:contain}
+.pr .nothumb{display:block}
+.pr .wa{font-family:var(--head);font-weight:var(--hw);font-size:1.1em}
+.pr .wm{color:var(--muted);font-size:.9em}
+.pr .cost{text-align:end;font-family:var(--head);font-weight:var(--hw);font-size:1.2em;white-space:nowrap}
+.pr .st{display:block;font-family:var(--body);font-weight:400;font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .sheet{zoom:.5}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none;margin:0;height:calc(var(--h) - .6mm);break-after:page;break-inside:avoid}
+  .sheet:last-child{break-after:auto}
+}
+
+.theme-salon{--paper:#f5f0e2;--lbl:#f8f4e8;--ink:#1f2a24;--muted:#58604f;--accent:#2d5a43;--rule:#c9bd94;--hw:600;
+  --head:"Cormorant Garamond","Iowan Old Style",Garamond,Georgia,"Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",serif;--body:"EB Garamond","Iowan Old Style",Garamond,Georgia,"Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",serif}
+.theme-salon{line-height:1.38}
+.theme-salon .ttl{font-weight:600;letter-spacing:.005em;line-height:1.04}
+.theme-salon .kick{font-variant:small-caps;text-transform:lowercase;letter-spacing:.2em;font-size:1.05em;color:var(--accent)}
+.theme-salon .hd,.theme-salon .ft,.theme-salon .k-tw .bd{text-align:center}
+.theme-salon.k-tw .bd,.theme-salon.k-panel .bd,.theme-salon.k-wel .bd{text-align:center}
+.theme-salon .ft{justify-content:center;text-align:center}
+.theme-salon.k-sec .hd,.theme-salon.k-floor .hd,.theme-salon.k-art .hd,.theme-salon.k-notes .hd,.theme-salon.k-price .hd{text-align:start}
+.theme-salon .pg::before{content:"";position:absolute;inset:calc(var(--k)*6mm);border:.3mm solid #b59a58;box-shadow:inset 0 0 0 calc(var(--k)*1mm) var(--paper),inset 0 0 0 calc(var(--k)*1.3mm) #b59a58;pointer-events:none}
+.theme-salon .pg{padding:calc(var(--k)*17mm) calc(var(--k)*18mm) calc(var(--k)*15mm)}
+.theme-salon .lbl{border:.25mm solid #b59a58;outline-color:#a9a9a9}
+.theme-salon .lbl-in{--bs:10.4pt;padding:5.5mm 6mm 4.5mm}
+.theme-salon .lbl-artist{font-variant:small-caps;letter-spacing:.06em;font-size:1.3em}
+.theme-salon .lbl-num{color:var(--accent);font-style:italic;font-size:1.15em}
+.theme-salon .lbl-text{border-top:.2mm solid #b59a58;font-size:.98em}
+.theme-salon .shape{position:absolute;inset:0;background:radial-gradient(ellipse 46% 36% at 50% 52%,transparent 0 62%,#b59a58 62.4% 64%,transparent 64.4%),radial-gradient(ellipse 46% 36% at 50% 52%,#2d5a43 0 62%,transparent 62.4%),#ebe3cb}
+.theme-salon .fl .room,.theme-salon .w .n,.theme-salon .pr .n{font-style:italic;letter-spacing:.02em}
+.theme-salon .w .th,.theme-salon .pr .th{box-shadow:0 0 0 .4mm #b59a58}
+.theme-salon .k-cover .meta,.theme-salon.k-cover .hd{text-align:center}
+.theme-salon.k-back .pg{align-items:center;text-align:center}
+
+</style>
+</head>
+<body>
+<section class="sheet  k-tw theme-salon" data-kind="tw" style="--w:210mm;--h:297mm;--k:1.0000"><div class="pg"><div class="hd"><p class="kick" dir="auto">Exhibition</p><h1 class="ttl" dir="auto">Harbour Light</h1><p class="sub" dir="auto">Six painters on water, weather and the hour before dusk</p></div>
+<div class="bd txt" data-fit><p dir="auto">Harbour Light follows one afternoon across six studios. Each painter works from the same stretch of water, at a different hour and in a different weather.</p>
+<p dir="auto">The rooms move from slack water to a coming storm to the last light. Stay with one picture for a minute. The colour changes while you look.</p></div>
+<div class="ft"><div><p class="meta" dir="auto">12 April to 28 June 2027<br>Northquay Gallery</p><p class="cur" dir="auto">Curated by Maren Oyelaran</p></div></div></div></section>
+<section class="sheet  k-panel theme-salon" data-kind="panel" style="--w:210mm;--h:297mm;--k:1.0000"><div class="pg"><div class="hd"><p class="kick" dir="auto">Gallery 1</p><h1 class="ttl" dir="auto">Slack Water</h1></div>
+<div class="bd txt" data-fit><p dir="auto">The tide stops and the harbour goes still. These paintings hold that pause: flat water, low sun and almost no horizon.</p></div>
+<div class="ft"><p class="meta" dir="auto">Harbour Light</p></div></div></section>
+<section class="sheet  k-panel theme-salon" data-kind="panel" style="--w:210mm;--h:297mm;--k:1.0000"><div class="pg"><div class="hd"><p class="kick" dir="auto">Gallery 2</p><h1 class="ttl" dir="auto">Weather Coming</h1></div>
+<div class="bd txt" data-fit><p dir="auto">Wind first, then colour. The painters here work fast, in hard bands and sudden arcs, before the front arrives.</p></div>
+<div class="ft"><p class="meta" dir="auto">Harbour Light</p></div></div></section>
+<section class="sheet  k-panel theme-salon" data-kind="panel" style="--w:210mm;--h:297mm;--k:1.0000"><div class="pg"><div class="hd"><p class="kick" dir="auto">Gallery 3</p><h1 class="ttl" dir="auto">The Last Light</h1></div>
+<div class="bd txt" data-fit><p dir="auto">The sun drops behind the breakwater. Dark grounds, small bright discs and long reflections close the show.</p></div>
+<div class="ft"><p class="meta" dir="auto">Harbour Light</p></div></div></section>
+<section class="sheet sheet-labels k-tomb theme-salon" data-kind="tomb" style="--w:210mm;--h:297mm;--k:1.0000"><div class="grid grid-tomb"><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">2</p><p class="lbl-artist" dir="auto">Odette Brannigan <span class="born">b. 1984</span></p><p class="lbl-title" dir="auto"><em>Chalk Tide</em><span class="yr">, 2025</span></p><p class="lbl-medium" dir="auto">Pigment and chalk on canvas</p><p class="lbl-dim"><span class="cm">150 × 120 cm</span> <span class="in">(59 × 47 1/4 in)</span></p><p class="lbl-credit" dir="auto">Collection of the Northquay Trust</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">3</p><p class="lbl-artist" dir="auto">Imke Dorrestein <span class="born">b. 1965</span></p><p class="lbl-title" dir="auto"><em>Small Harbour with Three Bands</em><span class="yr">, 2023</span></p><p class="lbl-medium" dir="auto">Egg tempera on panel</p><p class="lbl-dim"><span class="cm">35 × 28 cm</span> <span class="in">(13 3/4 × 11 in)</span></p><p class="lbl-credit" dir="auto">Private collection</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">5</p><p class="lbl-artist" dir="auto">Dario Pellegrini-Hart <span class="born">b. 1978</span></p><p class="lbl-title" dir="auto"><em>Front Approaching</em><span class="yr">, 2025</span></p><p class="lbl-medium" dir="auto">Acrylic on canvas</p><p class="lbl-dim"><span class="cm">96 × 120 cm</span> <span class="in">(37 3/4 × 47 1/4 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist and Marlow Street Projects</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">7</p><p class="lbl-artist" dir="auto">Odette Brannigan <span class="born">b. 1984</span></p><p class="lbl-title" dir="auto"><em>Pale Ring</em><span class="yr">, 2026</span></p><p class="lbl-medium" dir="auto">Pigment and chalk on canvas</p><p class="lbl-dim"><span class="cm">100 × 90 cm</span> <span class="in">(39 3/8 × 35 3/8 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">8</p><p class="lbl-artist" dir="auto">Halvard Lindqvist <span class="born">b. 1971</span></p><p class="lbl-title" dir="auto"><em>Quay Wall, Noon</em><span class="yr">, 2025</span></p><p class="lbl-medium" dir="auto">Oil on linen</p><p class="lbl-dim"><span class="cm">80 × 100 cm</span> <span class="in">(31 1/2 × 39 3/8 in)</span></p><p class="lbl-credit" dir="auto">Private collection</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">10</p><p class="lbl-artist" dir="auto">Tomasz Wierzba <span class="born">1949 to 2019</span></p><p class="lbl-title" dir="auto"><em>Evening Swell</em><span class="yr">, 2018</span></p><p class="lbl-medium" dir="auto">Oil on canvas</p><p class="lbl-dim"><span class="cm">80 × 100 cm</span> <span class="in">(31 1/2 × 39 3/8 in)</span></p><p class="lbl-credit" dir="auto">Lent by the Wierzba family</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">11</p><p class="lbl-artist" dir="auto">Dario Pellegrini-Hart <span class="born">b. 1978</span></p><p class="lbl-title" dir="auto"><em>Bridge View, Dusk Crossing</em><span class="yr">, 2024</span></p><p class="lbl-medium" dir="auto">Acrylic on canvas</p><p class="lbl-dim"><span class="cm">80 × 80 cm</span> <span class="in">(31 1/2 × 31 1/2 in)</span></p><p class="lbl-credit" dir="auto">Collection of the Northquay Trust</p></div></div><div class="lbl lbl-tomb"><div class="lbl-in" data-fit><p class="lbl-num">12</p><p class="lbl-artist" dir="auto">Suyin Calloway <span class="born">b. 1990</span></p><p class="lbl-title" dir="auto"><em>Slant of Evening</em><span class="yr">, 2027</span></p><p class="lbl-medium" dir="auto">Cut paper and acrylic on board</p><p class="lbl-dim"><span class="cm">80 × 100 cm</span> <span class="in">(31 1/2 × 39 3/8 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist</p></div></div></div></section>
+<section class="sheet sheet-labels k-ext theme-salon" data-kind="ext" style="--w:210mm;--h:297mm;--k:1.0000"><div class="grid grid-ext"><div class="lbl lbl-ext"><div class="lbl-in" data-fit><p class="lbl-num">1</p><p class="lbl-artist" dir="auto">Halvard Lindqvist <span class="born">b. 1971</span></p><p class="lbl-title" dir="auto"><em>Slack Water, Eight O&#39;Clock</em><span class="yr">, 2024</span></p><p class="lbl-medium" dir="auto">Oil on linen</p><p class="lbl-dim"><span class="cm">120 × 120 cm</span> <span class="in">(47 1/4 × 47 1/4 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist</p><div class="lbl-text"><p dir="auto">The tide turns at eight and the harbour holds its breath. Lindqvist paints that pause as two overlapping discs, one of warm sun and one of its reflection, so the water seems to hold a second sky.</p></div></div></div><div class="lbl lbl-ext"><div class="lbl-in" data-fit><p class="lbl-num">4</p><p class="lbl-artist" dir="auto">Tomasz Wierzba <span class="born">1949 to 2019</span></p><p class="lbl-title" dir="auto"><em>East Pier, Low Water</em><span class="yr">, 2016</span></p><p class="lbl-medium" dir="auto">Oil on board</p><p class="lbl-dim"><span class="cm">61 × 76.2 cm</span> <span class="in">(24 × 30 in)</span></p><p class="lbl-credit" dir="auto">Lent by the Wierzba family</p><div class="lbl-text"><p dir="auto">Wierzba returned to the east pier almost every morning for forty years. In this late picture the water is a set of flat bands and the pier has gone, leaving only the habit of looking.</p></div></div></div><div class="lbl lbl-ext"><div class="lbl-in" data-fit><p class="lbl-num">6</p><p class="lbl-artist" dir="auto">Suyin Calloway <span class="born">b. 1990</span></p><p class="lbl-title" dir="auto"><em>Wind, Six Strips</em><span class="yr">, 2026</span></p><p class="lbl-medium" dir="auto">Cut paper and acrylic on board</p><p class="lbl-dim"><span class="cm">100 × 100 cm</span> <span class="in">(39 3/8 × 39 3/8 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist</p><div class="lbl-text"><p dir="auto">Calloway cuts the sky into strips and lays them down one at a time. The harder the wind in the picture, the narrower the strips. This is her sixth cut and her narrowest.</p></div></div></div><div class="lbl lbl-ext"><div class="lbl-in" data-fit><p class="lbl-num">9</p><p class="lbl-artist" dir="auto">Imke Dorrestein <span class="born">b. 1965</span></p><p class="lbl-title" dir="auto"><em>Breakwater, Last Light</em><span class="yr">, 2026</span></p><p class="lbl-medium" dir="auto">Egg tempera on panel</p><p class="lbl-dim"><span class="cm">40 × 40 cm</span> <span class="in">(15 3/4 × 15 3/4 in)</span></p><p class="lbl-credit" dir="auto">Courtesy of the artist</p><div class="lbl-text"><p dir="auto">Dorrestein spent four months on this panel. The sun is the size of a coin and sits just above the line where the breakwater meets the water. The warm disc glows because the ground around it is so dark.</p></div></div></div></div></section>
+<script>(function(){function over(e){return e.scrollHeight>e.clientHeight+1||e.scrollWidth>e.clientWidth+1}function fit(){var bad=0;document.querySelectorAll('body [data-fit]').forEach(function(e){var s=1;e.style.setProperty('--scale','1');while(over(e)&&s>0.5){s=Math.round((s-0.03)*100)/100;e.style.setProperty('--scale',String(s));}e.setAttribute('data-scale',String(s));if(over(e))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

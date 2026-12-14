@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/exhibit-md/main/schema/exhibit-md.schema.json",
+  "title": "Exhibit show",
+  "description": "One exhibition: title, dates, venue and the works. Rendered to wall labels, a gallery guide or a price list.",
+  "type": "object",
+  "required": ["title", "dates", "venue", "works"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The exhibition title." },
+    "subtitle": { "type": "string", "maxLength": 160, "description": "One line under the title." },
+    "dates": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The run of the show, as you want it printed." },
+    "venue": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The gallery or space." },
+    "address": { "type": "string", "maxLength": 160 },
+    "hours": { "type": "string", "maxLength": 160, "description": "Opening hours." },
+    "curator": { "type": "string", "maxLength": 120 },
+    "intro": { "type": "string", "maxLength": 1600, "description": "The title wall text. A blank line starts a paragraph." },
+    "sections": {
+      "type": "array",
+      "maxItems": 12,
+      "description": "Rooms or themes, in walking order. Each gets a wall panel and a guide page.",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "maxLength": 40, "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Short name that works use in \"section\"." },
+          "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "room": { "type": "string", "maxLength": 60, "description": "Where it is, such as \"Gallery 2\"." },
+          "intro": { "type": "string", "maxLength": 900, "description": "The panel text." }
+        }
+      }
+    },
+    "artists": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 100, "description": "Matches \"artist\" on the works." },
+          "born": { "type": "string", "maxLength": 40, "description": "Dates as printed, such as \"b. 1971\"." },
+          "bio": { "type": "string", "maxLength": 700, "description": "Printed in the guide." }
+        }
+      }
+    },
+    "works": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["artist", "title", "year", "medium"],
+        "additionalProperties": false,
+        "properties": {
+          "artist": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "title": { "type": "string", "minLength": 1, "maxLength": 160, "description": "Printed in italics." },
+          "year": { "type": "string", "minLength": 1, "maxLength": 40, "description": "Such as \"2024\" or \"c. 1990\"." },
+          "medium": { "type": "string", "minLength": 1, "maxLength": 160 },
+          "size": {
+            "type": "object",
+            "required": ["h", "w"],
+            "additionalProperties": false,
+            "description": "Height, width and optional depth. The labels print centimetres and inches.",
+            "properties": {
+              "h": { "type": "number", "exclusiveMinimum": 0, "maximum": 5000 },
+              "w": { "type": "number", "exclusiveMinimum": 0, "maximum": 5000 },
+              "d": { "type": "number", "exclusiveMinimum": 0, "maximum": 5000 },
+              "unit": { "enum": ["cm", "in"], "default": "cm", "description": "The unit of h, w and d." }
+            }
+          },
+          "credit": { "type": "string", "maxLength": 200, "description": "Credit line, such as \"Courtesy of the artist\"." },
+          "text": { "type": "string", "maxLength": 800, "description": "A long label text. A work with text gets an extended label." },
+          "image": { "type": "string", "maxLength": 240, "description": "Path to .svg, .png, .jpg, .webp or .gif, relative to the JSON file." },
+          "price": { "type": "string", "maxLength": 60, "description": "Free text, printed as written. Used by the price list." },
+          "status": { "enum": ["available", "reserved", "sold"] },
+          "section": { "type": "string", "maxLength": 40, "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "A section id. Required when the show has sections." }
+        }
+      }
+    },
+    "theme": { "enum": ["wall", "salon", "kunst", "noir", "fair"], "default": "wall" },
+    "paper": { "enum": ["a5", "a4", "letter"], "description": "Default depends on the mode: labels a4, guide a5, prices a4. Labels need a4 or letter." },
+    "mode": { "enum": ["labels", "guide", "prices"], "default": "labels" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    }
+  }
+}

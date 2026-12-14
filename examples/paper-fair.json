@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/exhibit-md/main/schema/exhibit-md.schema.json",
+  "title": "Lowmoor Editions at Paper Fair",
+  "subtitle": "Booth C12: new prints and unique works on paper",
+  "dates": "Preview 4 March 2027, public days 5 to 7 March",
+  "venue": "Lowmoor Editions",
+  "address": "Booth C12, Exhibition Hall 2",
+  "curator": "Priya Ashworth-Doyle, director",
+  "intro": "Prices include framing and are quoted in euros. Ask the booth team for a condition report on any work.",
+  "artists": [
+    { "name": "Noor Valtteri" },
+    { "name": "Callum Everhart-Sol" },
+    { "name": "Yevgenia Brandt" },
+    { "name": "Mateo Kowalczyk-Lund" }
+  ],
+  "works": [
+    { "artist": "Noor Valtteri", "title": "Sea Glass I", "year": "2026", "medium": "Screenprint on cotton paper, edition of 20", "size": { "h": 50, "w": 40 }, "image": "art/bands-4.svg", "price": "€1,400", "status": "available" },
+    { "artist": "Noor Valtteri", "title": "Sea Glass II", "year": "2026", "medium": "Screenprint on cotton paper, edition of 20", "size": { "h": 50, "w": 40 }, "image": "art/tide-3.svg", "price": "€1,400", "status": "sold" },
+    { "artist": "Noor Valtteri", "title": "Sea Glass III", "year": "2026", "medium": "Screenprint on cotton paper, edition of 20", "size": { "h": 50, "w": 40 }, "image": "art/sun-arc-2.svg", "price": "€1,400", "status": "available" },
+    { "artist": "Callum Everhart-Sol", "title": "Study for a Door", "year": "2025", "medium": "Gouache on paper", "size": { "h": 38, "w": 28 }, "image": "art/blocks-2.svg", "price": "€2,200", "status": "reserved" },
+    { "artist": "Callum Everhart-Sol", "title": "Study for a Stair", "year": "2025", "medium": "Gouache on paper", "size": { "h": 38, "w": 28 }, "image": "art/slant-3.svg", "price": "€2,200", "status": "available" },
+    { "artist": "Callum Everhart-Sol", "title": "Study for a Window", "year": "2025", "medium": "Gouache on paper", "size": { "h": 38, "w": 28 }, "image": "art/rings-1.svg", "price": "€2,200", "status": "available" },
+    { "artist": "Yevgenia Brandt", "title": "Orchard Rows, Winter", "year": "2024", "medium": "Woodcut on Japanese paper, edition of 12", "size": { "h": 60, "w": 90 }, "image": "art/dots-3.svg", "price": "€3,100", "status": "available" },
+    { "artist": "Yevgenia Brandt", "title": "Orchard Rows, Summer", "year": "2024", "medium": "Woodcut on Japanese paper, edition of 12", "size": { "h": 60, "w": 90 }, "image": "art/bands-1.svg", "price": "€3,100", "status": "available" },
+    { "artist": "Yevgenia Brandt", "title": "Orchard, Proof", "year": "2024", "medium": "Woodcut on Japanese paper, artist's proof", "size": { "h": 60, "w": 90 }, "image": "art/tide-1.svg", "price": "€4,000", "status": "reserved" },
+    { "artist": "Mateo Kowalczyk-Lund", "title": "Moon Over Roofs", "year": "2027", "medium": "Ink and gold leaf on paper", "size": { "h": 70, "w": 50 }, "image": "art/rings-2.svg", "price": "€5,600", "status": "available" },
+    { "artist": "Mateo Kowalczyk-Lund", "title": "Moon Over Water", "year": "2027", "medium": "Ink and gold leaf on paper", "size": { "h": 70, "w": 50 }, "image": "art/arc-5.svg", "price": "€5,600", "status": "sold" },
+    { "artist": "Mateo Kowalczyk-Lund", "title": "Moon, Small", "year": "2027", "medium": "Ink and gold leaf on paper", "size": { "h": 20, "w": 20 }, "image": "art/sun-arc-1.svg", "price": "€900", "status": "available" },
+    { "artist": "Noor Valtteri", "title": "Harbour Wall, Two Colours", "year": "2025", "medium": "Screenprint on cotton paper, edition of 30", "size": { "h": 40, "w": 50 }, "image": "art/blocks-4.svg", "price": "€950", "status": "available" },
+    { "artist": "Callum Everhart-Sol", "title": "Lamp, Late", "year": "2026", "medium": "Gouache on paper", "size": { "h": 30, "w": 30 }, "image": "art/rings-3.svg", "price": "€1,800", "status": "available" }
+  ],
+  "theme": "fair",
+  "mode": "prices",
+  "lang": "en"
+}

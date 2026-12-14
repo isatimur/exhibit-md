@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/exhibit-md/main/schema/exhibit-md.schema.json",
+  "title": "Quiet Rooms",
+  "subtitle": "Paintings by Ruth Adewale-Lang",
+  "dates": "3 September to 14 November 2027",
+  "venue": "The Lantern House",
+  "address": "2 Mill Lane, Ashby Green",
+  "hours": "Wednesday to Sunday, 11:00 to 16:00",
+  "curator": "Joaquim Beresford",
+  "intro": "For ten years Ruth Adewale-Lang has painted rooms with nobody in them. A table, a window, a door left open.\n\nThis is her first solo show. It brings together eight paintings made between 2019 and 2027. Each one starts from a real room and ends as a few shapes of colour.\n\nTake your time. The rooms are quiet on purpose.",
+  "artists": [
+    {
+      "name": "Ruth Adewale-Lang",
+      "born": "b. 1980",
+      "bio": "Ruth Adewale-Lang was born in Ashby Green and studied painting in the north of England. She works in a rented room above a bakery. She paints with oil and a palette knife, and scrapes back each picture until the room is hard to name."
+    }
+  ],
+  "works": [
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Kitchen at Four", "year": "2019", "medium": "Oil on canvas",
+      "size": { "h": 100, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/sun-arc-4.svg",
+      "text": "The first of the rooms. A kitchen table, seen from the door, in the hour when the light turns amber. The green disc is a pan lid. The gold is the window."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Front Room, Curtains Drawn", "year": "2020", "medium": "Oil on canvas",
+      "size": { "h": 120, "w": 90 }, "credit": "Private collection", "image": "art/bands-3.svg",
+      "text": "During the long winter of 2020 Adewale-Lang painted only the room she was in. Curtain and wall run together in warm vertical bands. A thin pale strip near the base is the gap under the door."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Stair Window", "year": "2021", "medium": "Oil and wax on linen",
+      "size": { "h": 90, "w": 90 }, "credit": "Collection of the Ashby Green Library", "image": "art/rings-4.svg",
+      "text": "The round window on the half landing is the one fixed point in a house that was always changing. Here it spreads out in rings, like a stone dropped in still water."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Open Door, Evening", "year": "2023", "medium": "Oil on canvas",
+      "size": { "h": 100, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/arc-5.svg",
+      "text": "A doorway at dusk. The sun has left the room and only the arch of the hallway holds any light. Adewale-Lang calls this the loneliest picture in the show, and the one she is fondest of."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Table and Two Chairs", "year": "2024", "medium": "Oil on canvas",
+      "size": { "h": 80, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/blocks-3.svg",
+      "text": "Two chairs and a table, reduced to three blocks. She painted it the week after a friend moved away. The pale square on the right is the chair nobody sat in."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Bakery Stairs", "year": "2025", "medium": "Oil on canvas",
+      "size": { "h": 150, "w": 100 }, "credit": "Private collection", "image": "art/slant-4.svg",
+      "text": "The steep stairs to her studio, seen from the bottom. The diagonal is the banister. She climbs them four times a day, and she says the picture is mostly about breath."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Window, Rain", "year": "2026", "medium": "Oil on linen",
+      "size": { "h": 80, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/tide-4.svg",
+      "text": "Rain on glass turns a view into a set of horizontal waves. The scraped lines near the top mark where the paint was lifted back to the white ground."
+    },
+    {
+      "artist": "Ruth Adewale-Lang", "title": "Room, Unnamed", "year": "2027", "medium": "Oil on canvas",
+      "size": { "h": 100, "w": 100 }, "credit": "Courtesy of the artist", "image": "art/dots-2.svg",
+      "text": "The newest picture has no room in it that she can name. A grid of small dots and one large disc fill the canvas. She says the room is the one she has not lived in yet."
+    }
+  ],
+  "theme": "salon",
+  "mode": "guide",
+  "lang": "en"
+}

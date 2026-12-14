@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "exhibit-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the works in a show, get wall labels and a gallery guide to print. Install via /plugin marketplace add isatimur/exhibit-md or npx skills add isatimur/exhibit-md.",
+  "plugins": [
+    {
+      "name": "exhibit-md",
+      "source": "./",
+      "description": "exhibit-md skill: the works in a show → JSON → validate → theme previews → wall labels, a gallery guide or a price list as print-ready HTML.",
+      "homepage": "https://isatimur.github.io/exhibit-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/exhibit-md/main/schema/exhibit-md.schema.json",
+  "title": "光の庭",
+  "subtitle": "Garden of Light · Сад света",
+  "dates": "2027年5月8日から7月4日まで",
+  "venue": "ひかり美術ホール",
+  "address": "架空市みなと通り3丁目",
+  "hours": "火曜日から日曜日 10:00 から 17:00",
+  "curator": "榊原 すみれ",
+  "intro": "この展覧会は、三人の作家が光の庭をそれぞれの言葉で描いた作品を集めています。\n\nGarden of Light brings together three painters who share one subject and no common language. Свет в этом саду говорит на трёх языках.",
+  "sections": [
+    { "id": "morning", "room": "第一展示室", "title": "朝の庭", "intro": "霧が上がる前の、青みがかった光。" },
+    { "id": "evening", "room": "第二展示室", "title": "夕方の庭", "intro": "長い影と、低い金色の光。" }
+  ],
+  "artists": [
+    { "name": "榊原 すみれ", "born": "1979年生まれ", "bio": "油彩と和紙を重ねて描く。庭の同じ場所に毎朝座り、光の変化を記録している。" },
+    { "name": "Мирослава Дубина-Лесная", "born": "р. 1986", "bio": "Мирослава работает масляными красками на льняном холсте. Каждую картину она начинает с неба и заканчивает тенью." },
+    { "name": "Ellis Marchbanks-Oyelowo", "born": "b. 1992", "bio": "Ellis Marchbanks-Oyelowo makes screenprints and cut-paper collages. The garden in this show is the one behind the studio." }
+  ],
+  "works": [
+    { "section": "morning", "artist": "榊原 すみれ", "title": "朝霧", "year": "2026", "medium": "油彩、和紙、キャンバス", "size": { "h": 100, "w": 100 }, "credit": "作家蔵", "image": "art/sun-arc-4.svg", "text": "霧が上がる前の庭を、青と白の二つの円で描いた作品。左下の淡い円は、まだ動かない霧を表している。" },
+    { "section": "morning", "artist": "Мирослава Дубина-Лесная", "title": "Утренняя дорожка", "year": "2025", "medium": "Масло, холст", "size": { "h": 100, "w": 80 }, "credit": "Из коллекции художницы", "image": "art/bands-4.svg" },
+    { "section": "morning", "artist": "Ellis Marchbanks-Oyelowo", "title": "Back Garden, Six Greens", "year": "2027", "medium": "Screenprint on paper, edition of 15", "size": { "h": 56, "w": 76 }, "credit": "Courtesy of the artist", "image": "art/blocks-4.svg" },
+    { "section": "evening", "artist": "榊原 すみれ", "title": "夕光の石", "year": "2027", "medium": "油彩、和紙、キャンバス", "size": { "h": 80, "w": 100 }, "credit": "個人蔵", "image": "art/rings-1.svg" },
+    { "section": "evening", "artist": "Мирослава Дубина-Лесная", "title": "Длинная тень", "year": "2026", "medium": "Масло, холст", "size": { "h": 90, "w": 90 }, "credit": "Из коллекции художницы", "image": "art/slant-2.svg", "text": "Тень от старой яблони доходит до самого края холста. Мирослава писала её в один вечер и больше не возвращалась к картине." },
+    { "section": "evening", "artist": "Ellis Marchbanks-Oyelowo", "title": "Low Sun, Cut Paper", "year": "2027", "medium": "Cut paper collage", "size": { "h": 44, "w": 55 }, "credit": "Courtesy of the artist", "image": "art/sun-arc-3.svg" }
+  ],
+  "theme": "kunst",
+  "mode": "guide",
+  "lang": "ja"
+}
